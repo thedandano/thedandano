@@ -1,54 +1,55 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="713" height="144" viewBox="0 0 713 144" role="img" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10">
-<title>Merged pull requests by week since Feb 2026. Totals, in the order the bars stack from the bottom: callback 109, Solar stack 41, World Cup Bar 5, Other 7.</title>
+<title>Merged pull requests by week since Feb 2026. Totals, in the order the bars stack from the bottom: callback 117, Solar stack 41, World Cup Bar 5, Other 7.</title>
 <line x1="24" y1="8" x2="713" y2="8" stroke="#3d444d" stroke-width="1"/>
 <text x="20" y="12" text-anchor="end" fill="#9198a1">30</text>
 <line x1="24" y1="56" x2="713" y2="56" stroke="#3d444d" stroke-width="1"/>
 <text x="20" y="60" text-anchor="end" fill="#9198a1">15</text>
 <line x1="24" y1="104" x2="713" y2="104" stroke="#3d444d" stroke-width="1"/>
 <text x="20" y="108" text-anchor="end" fill="#9198a1">0</text>
-<rect x="24" y="100.8" width="12" height="2.2" rx="1" fill="#6e7681"/>
-<rect x="40" y="100.8" width="12" height="2.2" rx="1" fill="#6e7681"/>
-<rect x="184" y="97.6" width="12" height="5.4" rx="1" fill="#3987e5"/>
-<rect x="184" y="78.4" width="12" height="18.2" rx="1" fill="#d95926"/>
-<rect x="200" y="36.8" width="12" height="66.2" rx="1" fill="#3987e5"/>
-<rect x="232" y="88" width="12" height="15" rx="1" fill="#3987e5"/>
-<rect x="264" y="100.8" width="12" height="2.2" rx="1" fill="#6e7681"/>
-<rect x="280" y="91.2" width="12" height="11.8" rx="1" fill="#3987e5"/>
-<rect x="296" y="88" width="12" height="15" rx="1" fill="#199e70"/>
-<rect x="312" y="94.4" width="12" height="8.6" rx="1" fill="#3987e5"/>
-<rect x="344" y="94.4" width="12" height="8.6" rx="1" fill="#3987e5"/>
-<rect x="360" y="100.8" width="12" height="2.2" rx="1" fill="#3987e5"/>
-<rect x="376" y="100.8" width="12" height="2.2" rx="1" fill="#d95926"/>
-<rect x="392" y="100.8" width="12" height="2.2" rx="1" fill="#3987e5"/>
-<rect x="440" y="91.2" width="12" height="11.8" rx="1" fill="#3987e5"/>
-<rect x="456" y="97.6" width="12" height="5.4" rx="1" fill="#3987e5"/>
-<rect x="456" y="11.2" width="12" height="85.4" rx="1" fill="#d95926"/>
-<rect x="472" y="91.2" width="12" height="11.8" rx="1" fill="#3987e5"/>
-<rect x="472" y="88" width="12" height="2.2" rx="1" fill="#d95926"/>
-<rect x="472" y="84.8" width="12" height="2.2" rx="1" fill="#6e7681"/>
-<rect x="488" y="97.6" width="12" height="5.4" rx="1" fill="#3987e5"/>
-<rect x="520" y="49.6" width="12" height="53.4" rx="1" fill="#3987e5"/>
-<rect x="520" y="46.4" width="12" height="2.2" rx="1" fill="#d95926"/>
-<rect x="536" y="88" width="12" height="15" rx="1" fill="#3987e5"/>
-<rect x="536" y="84.8" width="12" height="2.2" rx="1" fill="#d95926"/>
-<rect x="552" y="94.4" width="12" height="8.6" rx="1" fill="#3987e5"/>
-<rect x="552" y="84.8" width="12" height="8.6" rx="1" fill="#d95926"/>
-<rect x="552" y="78.4" width="12" height="5.4" rx="1" fill="#6e7681"/>
-<rect x="568" y="88" width="12" height="15" rx="1" fill="#3987e5"/>
-<rect x="600" y="56" width="12" height="47" rx="1" fill="#3987e5"/>
-<rect x="632" y="100.8" width="12" height="2.2" rx="1" fill="#d95926"/>
-<rect x="632" y="97.6" width="12" height="2.2" rx="1" fill="#6e7681"/>
-<rect x="648" y="65.6" width="12" height="37.4" rx="1" fill="#3987e5"/>
+<rect x="24" y="100.8" width="11" height="2.2" rx="1" fill="#6e7681"/>
+<rect x="39" y="100.8" width="11" height="2.2" rx="1" fill="#6e7681"/>
+<rect x="174" y="97.6" width="11" height="5.4" rx="1" fill="#3987e5"/>
+<rect x="174" y="78.4" width="11" height="18.2" rx="1" fill="#d95926"/>
+<rect x="189" y="36.8" width="11" height="66.2" rx="1" fill="#3987e5"/>
+<rect x="219" y="88" width="11" height="15" rx="1" fill="#3987e5"/>
+<rect x="249" y="100.8" width="11" height="2.2" rx="1" fill="#6e7681"/>
+<rect x="264" y="91.2" width="11" height="11.8" rx="1" fill="#3987e5"/>
+<rect x="279" y="88" width="11" height="15" rx="1" fill="#199e70"/>
+<rect x="294" y="94.4" width="11" height="8.6" rx="1" fill="#3987e5"/>
+<rect x="324" y="94.4" width="11" height="8.6" rx="1" fill="#3987e5"/>
+<rect x="339" y="100.8" width="11" height="2.2" rx="1" fill="#3987e5"/>
+<rect x="354" y="100.8" width="11" height="2.2" rx="1" fill="#d95926"/>
+<rect x="369" y="100.8" width="11" height="2.2" rx="1" fill="#3987e5"/>
+<rect x="414" y="91.2" width="11" height="11.8" rx="1" fill="#3987e5"/>
+<rect x="429" y="97.6" width="11" height="5.4" rx="1" fill="#3987e5"/>
+<rect x="429" y="11.2" width="11" height="85.4" rx="1" fill="#d95926"/>
+<rect x="444" y="91.2" width="11" height="11.8" rx="1" fill="#3987e5"/>
+<rect x="444" y="88" width="11" height="2.2" rx="1" fill="#d95926"/>
+<rect x="444" y="84.8" width="11" height="2.2" rx="1" fill="#6e7681"/>
+<rect x="459" y="97.6" width="11" height="5.4" rx="1" fill="#3987e5"/>
+<rect x="489" y="49.6" width="11" height="53.4" rx="1" fill="#3987e5"/>
+<rect x="489" y="46.4" width="11" height="2.2" rx="1" fill="#d95926"/>
+<rect x="504" y="88" width="11" height="15" rx="1" fill="#3987e5"/>
+<rect x="504" y="84.8" width="11" height="2.2" rx="1" fill="#d95926"/>
+<rect x="519" y="94.4" width="11" height="8.6" rx="1" fill="#3987e5"/>
+<rect x="519" y="84.8" width="11" height="8.6" rx="1" fill="#d95926"/>
+<rect x="519" y="78.4" width="11" height="5.4" rx="1" fill="#6e7681"/>
+<rect x="534" y="88" width="11" height="15" rx="1" fill="#3987e5"/>
+<rect x="564" y="56" width="11" height="47" rx="1" fill="#3987e5"/>
+<rect x="594" y="100.8" width="11" height="2.2" rx="1" fill="#d95926"/>
+<rect x="594" y="97.6" width="11" height="2.2" rx="1" fill="#6e7681"/>
+<rect x="609" y="65.6" width="11" height="37.4" rx="1" fill="#3987e5"/>
+<rect x="639" y="78.4" width="11" height="24.6" rx="1" fill="#3987e5"/>
 <text x="24" y="118" fill="#9198a1">Feb</text>
-<text x="56" y="118" fill="#9198a1">Mar</text>
-<text x="136" y="118" fill="#9198a1">Apr</text>
-<text x="200" y="118" fill="#9198a1">May</text>
-<text x="264" y="118" fill="#9198a1">Jun</text>
-<text x="344" y="118" fill="#9198a1">Jul</text>
-<text x="408" y="118" fill="#9198a1">Aug</text>
-<text x="488" y="118" fill="#9198a1">Sep</text>
-<text x="552" y="118" fill="#9198a1">Oct</text>
-<text x="616" y="118" fill="#9198a1">Nov</text>
+<text x="54" y="118" fill="#9198a1">Mar</text>
+<text x="129" y="118" fill="#9198a1">Apr</text>
+<text x="189" y="118" fill="#9198a1">May</text>
+<text x="249" y="118" fill="#9198a1">Jun</text>
+<text x="324" y="118" fill="#9198a1">Jul</text>
+<text x="384" y="118" fill="#9198a1">Aug</text>
+<text x="459" y="118" fill="#9198a1">Sep</text>
+<text x="519" y="118" fill="#9198a1">Oct</text>
+<text x="579" y="118" fill="#9198a1">Nov</text>
 <rect x="24" y="126" width="10" height="10" rx="1" fill="#3987e5"/>
 <text x="38" y="135" fill="#9198a1">callback</text>
 <rect x="102" y="126" width="10" height="10" rx="1" fill="#d95926"/>

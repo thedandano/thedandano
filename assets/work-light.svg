@@ -50,6 +50,7 @@
 <text x="459" y="118" fill="#59636e">Sep</text>
 <text x="519" y="118" fill="#59636e">Oct</text>
 <text x="579" y="118" fill="#59636e">Nov</text>
+<text x="654" y="118" fill="#59636e">Dec</text>
 <rect x="24" y="126" width="10" height="10" rx="1" fill="#2a78d6"/>
 <text x="38" y="135" fill="#59636e">callback</text>
 <rect x="102" y="126" width="10" height="10" rx="1" fill="#eb6834"/>
